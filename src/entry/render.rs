@@ -8,7 +8,7 @@ use crossterm::{
 
 use std::io::{Write, stdout};
 
-use crate::{assets::asset::title, game::menu::MenuResult, render::raw_mode::cleanup_terminal};
+use crate::{assets::asset::title, entry::menu::MenuResult, render::raw_mode::cleanup_terminal};
 
 pub fn run() -> MenuResult {
     let mut stdout = stdout();

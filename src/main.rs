@@ -1,11 +1,11 @@
 mod assets;
 mod core;
-mod game;
+mod entry;
 mod helper;
 mod render;
 
-use game::entry::run;
-use game::menu::MenuResult;
+use entry::menu::MenuResult;
+use entry::render::run;
 
 fn main() {
     match run() {
